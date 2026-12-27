@@ -1,167 +1,158 @@
 {
-  "updated": "2026-12-27T16:50:20.972119",
+  "updated": "2026-12-27T21:16:42.440403",
   "incidents": [
     {
-      "date": "2026-12-23",
-      "lat": 2.4518,
-      "lng": 102.4522,
+      "date": "2026-12-22",
+      "lat": 5.5855,
+      "lng": 7.8944,
+      "type": "Armed Robbery",
+      "region": "Gulf of Guinea",
+      "description": "Unauthorized boarding while at anchor. Items stolen from deck.",
+      "reference": "REF-20261222-002"
+    },
+    {
+      "date": "2026-12-17",
+      "lat": 5.1754,
+      "lng": 5.5182,
+      "type": "Piracy",
+      "region": "Gulf of Guinea",
+      "description": "Vessel approached by armed skiffs. Evasive maneuvers taken.",
+      "reference": "REF-20261217-004"
+    },
+    {
+      "date": "2026-12-12",
+      "lat": 3.4767,
+      "lng": 102.287,
       "type": "Armed Robbery",
       "region": "Strait of Malacca",
       "description": "Unauthorized boarding while at anchor. Items stolen from deck.",
-      "reference": "REF-20261223-002"
-    },
-    {
-      "date": "2026-12-19",
-      "lat": 13.1457,
-      "lng": 43.2508,
-      "type": "Armed Robbery",
-      "region": "Gulf of Aden",
-      "description": "Unauthorized boarding while at anchor. Items stolen from deck.",
-      "reference": "REF-20261219-008"
-    },
-    {
-      "date": "2026-12-16",
-      "lat": 5.0717,
-      "lng": 51.5806,
-      "type": "Piracy",
-      "region": "Somalia Coast",
-      "description": "Vessel approached by armed skiffs. Evasive maneuvers taken.",
-      "reference": "REF-20261216-012"
-    },
-    {
-      "date": "2026-12-13",
-      "lat": 12.375,
-      "lng": 44.5334,
-      "type": "Suspicious Approach",
-      "region": "Gulf of Aden",
-      "description": "Unknown vessels approached at high speed. Watchkeeping increased.",
-      "reference": "REF-20261213-006"
-    },
-    {
-      "date": "2026-12-11",
-      "lat": 8.4322,
-      "lng": 114.4781,
-      "type": "Suspicious Activity",
-      "region": "South China Sea",
-      "description": "Maritime security incident reported.",
-      "reference": "REF-20261211-005"
+      "reference": "REF-20261212-008"
     },
     {
       "date": "2026-12-04",
-      "lat": 4.3505,
-      "lng": 7.5931,
-      "type": "Piracy",
-      "region": "Gulf of Guinea",
-      "description": "Vessel approached by armed skiffs. Evasive maneuvers taken.",
-      "reference": "REF-20261204-015"
-    },
-    {
-      "date": "2026-12-01",
-      "lat": 11.6927,
-      "lng": 42.7918,
-      "type": "Armed Robbery",
-      "region": "Gulf of Aden",
-      "description": "Unauthorized boarding while at anchor. Items stolen from deck.",
-      "reference": "REF-20261201-007"
-    },
-    {
-      "date": "2026-11-30",
-      "lat": 2.7825,
-      "lng": 2.9028,
-      "type": "Armed Robbery",
-      "region": "Gulf of Guinea",
-      "description": "Unauthorized boarding while at anchor. Items stolen from deck.",
-      "reference": "REF-20261130-001"
-    },
-    {
-      "date": "2026-11-29",
-      "lat": 1.8976,
-      "lng": 99.1702,
-      "type": "Armed Robbery",
-      "region": "Strait of Malacca",
-      "description": "Unauthorized boarding while at anchor. Items stolen from deck.",
-      "reference": "REF-20261129-011"
-    },
-    {
-      "date": "2026-11-27",
-      "lat": 8.9047,
-      "lng": 114.3132,
-      "type": "Suspicious Activity",
-      "region": "South China Sea",
-      "description": "Maritime security incident reported.",
-      "reference": "REF-20261127-004"
-    },
-    {
-      "date": "2026-11-21",
-      "lat": 3.9567,
-      "lng": 99.9179,
-      "type": "Armed Robbery",
-      "region": "Strait of Malacca",
-      "description": "Unauthorized boarding while at anchor. Items stolen from deck.",
-      "reference": "REF-20261121-003"
-    },
-    {
-      "date": "2026-11-16",
-      "lat": 11.5416,
-      "lng": 111.0014,
-      "type": "Suspicious Activity",
-      "region": "South China Sea",
-      "description": "Maritime security incident reported.",
-      "reference": "REF-20261116-013"
-    },
-    {
-      "date": "2026-11-14",
-      "lat": 10.7574,
-      "lng": 45.3196,
-      "type": "Piracy",
-      "region": "Gulf of Aden",
-      "description": "Vessel approached by armed skiffs. Evasive maneuvers taken.",
-      "reference": "REF-20261114-017"
-    },
-    {
-      "date": "2026-11-13",
-      "lat": 3.2759,
-      "lng": 8.1864,
-      "type": "Armed Robbery",
-      "region": "Nigeria Coast",
-      "description": "Unauthorized boarding while at anchor. Items stolen from deck.",
-      "reference": "REF-20261113-010"
-    },
-    {
-      "date": "2026-11-09",
-      "lat": 3.2335,
-      "lng": 102.7715,
-      "type": "Boarding",
-      "region": "Singapore Strait",
-      "description": "Unauthorized persons boarded vessel.",
-      "reference": "REF-20261109-016"
-    },
-    {
-      "date": "2026-11-09",
-      "lat": 4.4363,
-      "lng": 4.4846,
-      "type": "Kidnapping",
-      "region": "Nigeria Coast",
-      "description": "Crew members taken. Authorities notified.",
-      "reference": "REF-20261109-018"
-    },
-    {
-      "date": "2026-10-31",
-      "lat": 5.1676,
-      "lng": 48.1621,
+      "lat": 4.79,
+      "lng": 51.9385,
       "type": "Piracy",
       "region": "Somalia Coast",
       "description": "Vessel approached by armed skiffs. Evasive maneuvers taken.",
-      "reference": "REF-20261031-014"
+      "reference": "REF-20261204-014"
     },
     {
-      "date": "2026-10-28",
-      "lat": 13.5592,
-      "lng": 42.7996,
+      "date": "2026-12-01",
+      "lat": 9.621,
+      "lng": 109.3484,
+      "type": "Suspicious Activity",
+      "region": "South China Sea",
+      "description": "Maritime security incident reported.",
+      "reference": "REF-20261201-011"
+    },
+    {
+      "date": "2026-11-25",
+      "lat": 10.5428,
+      "lng": 44.6448,
+      "type": "Suspicious Approach",
+      "region": "Gulf of Aden",
+      "description": "Unknown vessels approached at high speed. Watchkeeping increased.",
+      "reference": "REF-20261125-015"
+    },
+    {
+      "date": "2026-11-24",
+      "lat": 14.3789,
+      "lng": 47.2895,
+      "type": "Suspicious Approach",
+      "region": "Gulf of Aden",
+      "description": "Unknown vessels approached at high speed. Watchkeeping increased.",
+      "reference": "REF-20261124-012"
+    },
+    {
+      "date": "2026-11-22",
+      "lat": 7.4414,
+      "lng": 50.5259,
+      "type": "Hijacking",
+      "region": "Somalia Coast",
+      "description": "Vessel boarded and taken control of by armed persons.",
+      "reference": "REF-20261122-005"
+    },
+    {
+      "date": "2026-11-21",
+      "lat": 5.2052,
+      "lng": 9.6779,
+      "type": "Armed Robbery",
+      "region": "Nigeria Coast",
+      "description": "Unauthorized boarding while at anchor. Items stolen from deck.",
+      "reference": "REF-20261121-016"
+    },
+    {
+      "date": "2026-11-17",
+      "lat": 0.8326,
+      "lng": 105.0978,
+      "type": "Theft",
+      "region": "Singapore Strait",
+      "description": "Stores stolen from deck during hours of darkness.",
+      "reference": "REF-20261117-001"
+    },
+    {
+      "date": "2026-11-17",
+      "lat": 11.0798,
+      "lng": 45.2645,
+      "type": "Piracy",
+      "region": "Gulf of Aden",
+      "description": "Vessel approached by armed skiffs. Evasive maneuvers taken.",
+      "reference": "REF-20261117-006"
+    },
+    {
+      "date": "2026-11-11",
+      "lat": 5.1143,
+      "lng": 3.4113,
+      "type": "Kidnapping",
+      "region": "Gulf of Guinea",
+      "description": "Crew members taken. Authorities notified.",
+      "reference": "REF-20261111-003"
+    },
+    {
+      "date": "2026-11-11",
+      "lat": 15.0879,
+      "lng": 37.2653,
       "type": "Suspicious Approach",
       "region": "Red Sea",
       "description": "Unknown vessels approached at high speed. Watchkeeping increased.",
-      "reference": "REF-20261028-009"
+      "reference": "REF-20261111-017"
+    },
+    {
+      "date": "2026-11-09",
+      "lat": 1.6555,
+      "lng": 102.4777,
+      "type": "Armed Robbery",
+      "region": "Strait of Malacca",
+      "description": "Unauthorized boarding while at anchor. Items stolen from deck.",
+      "reference": "REF-20261109-013"
+    },
+    {
+      "date": "2026-11-07",
+      "lat": 11.6576,
+      "lng": 46.8581,
+      "type": "Suspicious Approach",
+      "region": "Gulf of Aden",
+      "description": "Unknown vessels approached at high speed. Watchkeeping increased.",
+      "reference": "REF-20261107-010"
+    },
+    {
+      "date": "2026-11-04",
+      "lat": 12.9073,
+      "lng": 45.6631,
+      "type": "Suspicious Approach",
+      "region": "Gulf of Aden",
+      "description": "Unknown vessels approached at high speed. Watchkeeping increased.",
+      "reference": "REF-20261104-009"
+    },
+    {
+      "date": "2026-10-31",
+      "lat": 4.4008,
+      "lng": 2.5234,
+      "type": "Kidnapping",
+      "region": "Gulf of Guinea",
+      "description": "Crew members taken. Authorities notified.",
+      "reference": "REF-20261031-007"
     }
   ],
   "source": "Maritime Security Hotspot Data"
